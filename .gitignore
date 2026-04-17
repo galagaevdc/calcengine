@@ -1,0 +1,13 @@
+# binaries
+calcengine
+
+# Go
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
